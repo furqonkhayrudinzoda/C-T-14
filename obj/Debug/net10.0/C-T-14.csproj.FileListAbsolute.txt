@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C-T-14\C-T-14\bin\Debug\net10.0\C-T-14.exe
+C:\Users\user\Desktop\C-T-14\C-T-14\bin\Debug\net10.0\C-T-14.deps.json
+C:\Users\user\Desktop\C-T-14\C-T-14\bin\Debug\net10.0\C-T-14.runtimeconfig.json
+C:\Users\user\Desktop\C-T-14\C-T-14\bin\Debug\net10.0\C-T-14.dll
+C:\Users\user\Desktop\C-T-14\C-T-14\bin\Debug\net10.0\C-T-14.pdb
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.AssemblyInfo.cs
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.dll
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\refint\C-T-14.dll
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.pdb
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\C-T-14.genruntimeconfig.cache
+C:\Users\user\Desktop\C-T-14\C-T-14\obj\Debug\net10.0\ref\C-T-14.dll
